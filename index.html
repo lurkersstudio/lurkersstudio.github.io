@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lurkers Studio — Indie Game Studio</title>
+  <meta name="description" content="Lurkers Studio adalah studio game mobile independen asal Indonesia yang fokus mengembangkan game simulasi Android.">
+  <link rel="canonical" href="https://lurkersstudio.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lurkers Studio — Indie Game Studio">
+  <meta property="og:description" content="Lurkers Studio adalah studio game mobile independen asal Indonesia yang fokus mengembangkan game simulasi Android.">
+  <meta property="og:url" content="https://lurkersstudio.github.io/">
+  <meta property="og:image" content="https://lurkersstudio.github.io/assets/logo.jpg">
+
+  <!-- Favicon: Logo studio di folder assets/logo.jpg -->
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Lurkers Studio Beranda">
+        <span class="brand-logo-wrap">
+          <!-- GANTI LOGO: Letakkan file logo studio Anda di assets/logo.jpg -->
+          <img
+            src="assets/logo.jpg"
+            alt="Logo Lurkers Studio"
+            class="brand-logo"
+            width="32"
+            height="32"
+            onerror="this.parentElement.classList.add('is-fallback')"
+          >
+          <span class="brand-logo-fallback" aria-hidden="true">L</span>
+        </span>
+        <span>Lurkers Studio</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav aria-label="Navigasi utama">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Independent Mobile Game Studio · Indonesia
+        </p>
+        <h1 class="hero-title">Merancang game simulasi mobile yang rapi dan berkarakter.</h1>
+        <p class="hero-subtitle">
+          Lurkers Studio adalah studio game independen dari Indonesia yang membangun pengalaman simulasi Android dengan perhatian penuh pada detail mekanik dan kenyamanan bermain.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
+          <a href="#about" class="btn btn-secondary">Tentang Studio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section About / Tentang Studio -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Tentang Studio
+          </p>
+          <h2 class="section-title">Pendekatan independen yang fokus pada esensi gameplay.</h2>
+          <p class="section-desc">
+            Lurkers Studio adalah studio game independen asal Indonesia yang berfokus merancang game simulasi mobile untuk Android. Setiap sistem dikerjakan secara terukur dan rapi agar pengalaman bermain terasa solid, intuitif, dan menyenangkan untuk dimainkan kapan saja.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card">
+            <span class="card-index">01</span>
+            <h3 class="card-title">Focus on Simulation</h3>
+            <p class="card-text">
+              Kami berfokus pada genre simulasi dengan alur permainan yang jelas, progres yang terasa memuaskan, dan mekanik yang mudah dipahami.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">02</span>
+            <h3 class="card-title">Built for Android</h3>
+            <p class="card-text">
+              Dirancang khusus untuk perangkat mobile Android dengan kontrol yang responsif, antarmuka bersih, dan performa yang ringan.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">03</span>
+            <h3 class="card-title">Independent Studio</h3>
+            <p class="card-text">
+              Dikerjakan secara mandiri dari Indonesia dengan proses pengembangan yang transparan dan terbuka terhadap masukan pemain.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strip Tipis Status Studio -->
+    <aside class="status-strip" aria-label="Status Pengembangan Studio">
+      <div class="container status-inner">
+        <span class="status-badge">In Development</span>
+        <p>
+          Proyek game pertama kami sedang dalam tahap pengembangan. Ikuti devlog terbaru lewat <a href="#contact">media sosial kami</a>.
+        </p>
+      </div>
+    </aside>
+
+    <!-- Section Contact & Socials -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Contact &amp; Socials
+          </p>
+          <h2 class="section-title">Terhubung dengan Lurkers Studio.</h2>
+          <p class="section-desc">
+            Untuk keperluan kerja sama, pertanyaan umum, dukungan pemain, atau sekadar mengikuti perkembangan proyek terbaru kami.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Official Email Card -->
+          <div class="email-box">
+            <span class="email-label">Email Resmi</span>
+            <a href="mailto:contact.lurkersstudio@gmail.com" class="email-address">
+              contact.lurkersstudio@gmail.com
+            </a>
+            <div class="email-actions">
+              <a href="mailto:contact.lurkersstudio@gmail.com" class="btn btn-primary btn-compact">
+                Kirim Email
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="btn btn-secondary btn-compact"
+                data-email="contact.lurkersstudio@gmail.com"
+              >
+                <span class="copy-feedback">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-email-label">Salin Email</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Social Media Links -->
+          <ul class="social-list" aria-label="Media sosial Lurkers Studio">
+            <li>
+              <!-- Link TikTok resmi Lurkers Studio -->
+              <a href="https://www.tiktok.com/@lurkersstudio" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span class="social-meta">
+                  <span class="social-name">TikTok</span>
+                  <span class="social-handle">@lurkersstudio</span>
+                </span>
+                <svg class="social-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <!-- GANTI LINK SOSMED: Ganti placeholder URL Facebook di bawah ini -->
+              <a href="https://www.facebook.com/lurkersstudio" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span class="social-meta">
+                  <span class="social-name">Facebook</span>
+                  <span class="social-handle">Lurkers Studio</span>
+                </span>
+                <svg class="social-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <!-- GANTI LINK SOSMED: Ganti placeholder URL Instagram di bawah ini -->
+              <a href="https://www.instagram.com/lurkersstudio" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span class="social-meta">
+                  <span class="social-name">Instagram</span>
+                  <span class="social-handle">@lurkersstudio</span>
+                </span>
+                <svg class="social-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <!-- GANTI LINK SOSMED: Ganti placeholder URL YouTube di bawah ini -->
+              <a href="https://www.youtube.com/@lurkersstudio" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span class="social-meta">
+                  <span class="social-name">YouTube</span>
+                  <span class="social-handle">@lurkersstudio</span>
+                </span>
+                <svg class="social-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Lurkers Studio</p>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Vanilla JS: Mobile Nav Toggle & Copy Email -->
+  <script>
+    (function () {
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('primary-nav');
+
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            nav.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', function () {
+          var email = copyBtn.getAttribute('data-email');
+          var showCopied = function () {
+            copyLabel.textContent = 'Email Tersalin';
+            setTimeout(function () {
+              copyLabel.textContent = 'Salin Email';
+            }, 2200);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(showCopied);
+          } else {
+            var temp = document.createElement('input');
+            temp.value = email;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showCopied();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
