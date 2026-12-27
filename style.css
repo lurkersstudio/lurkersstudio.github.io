@@ -159,23 +159,6 @@ button {
   object-fit: cover;
 }
 
-.brand-logo-fallback {
-  display: none;
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: var(--accent);
-  line-height: 1;
-}
-
-.brand-logo-wrap.is-fallback .brand-logo {
-  display: none;
-}
-
-.brand-logo-wrap.is-fallback .brand-logo-fallback {
-  display: block;
-}
-
 .nav-toggle {
   display: inline-flex;
   align-items: center;
